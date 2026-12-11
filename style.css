@@ -1,0 +1,41 @@
+:root{
+  --violet:#883a8f; --vert:#2a8f47; --fond:#fdfcfd; --texte:#222; --doux:#5b5560;
+  --carte:#f4eef5; --bord:#d9cfdb; --a-completer:#fff3bf; --code:#f6f2f7;
+}
+@media (prefers-color-scheme:dark){
+  :root{--violet:#d49bdb; --vert:#6fd08a; --fond:#17141a; --texte:#ece8ee; --doux:#aaa3b0;
+        --carte:#241f28; --bord:#3b3341; --a-completer:#5a4d10; --code:#211c25;}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);
+  font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header.site{border-bottom:3px solid var(--violet);padding:1rem 1rem 0}
+header.site .titre{max-width:52rem;margin:0 auto .6rem;font-weight:700;color:var(--violet)}
+header.site .titre span{display:block;font-weight:400;font-size:.85rem;color:var(--doux)}
+nav{max-width:52rem;margin:0 auto;display:flex;flex-wrap:wrap;gap:.25rem}
+nav a{padding:.5rem .9rem;text-decoration:none;color:var(--texte);
+  border:1px solid var(--bord);border-bottom:none;border-radius:6px 6px 0 0;background:var(--carte)}
+nav a:hover{background:var(--bord)}
+nav a[aria-current="page"]{background:var(--violet);color:#fff;border-color:var(--violet);font-weight:600}
+main{max-width:52rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+h1{color:var(--violet);font-size:1.7rem;line-height:1.25;margin:.2rem 0 .3rem}
+h2{color:var(--violet);font-size:1.3rem;border-bottom:1px solid var(--bord);padding-bottom:.25rem;margin-top:2.4rem}
+h3{color:var(--vert);font-size:1.08rem;margin:1.6rem 0 .3rem}
+.meta{color:var(--doux);font-size:.92rem;margin:0 0 1.4rem}
+a{color:var(--violet)}
+code,pre{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem;background:var(--code)}
+code{padding:.05rem .3rem;border-radius:3px}
+pre{padding:.8rem 1rem;border-left:4px solid var(--vert);overflow-x:auto;line-height:1.45}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}
+th,td{border:1px solid var(--bord);padding:.4rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--carte)}
+.encadre{background:var(--carte);border-left:4px solid var(--violet);padding:.7rem 1rem;margin:1rem 0;border-radius:0 6px 6px 0}
+.encadre p{margin:.3rem 0}
+.consigne{color:var(--doux);font-size:.9rem;font-style:italic;margin-top:-.3rem}
+.a-completer{background:var(--a-completer);padding:0 .2rem;border-radius:3px}
+.aide{color:var(--doux);font-size:.88rem}
+ul.lecons{list-style:none;padding:0}
+ul.lecons li{padding:.6rem .9rem;border:1px solid var(--bord);border-radius:6px;margin:.5rem 0;background:var(--carte)}
+ul.lecons .a-venir{opacity:.6}
+footer{max-width:52rem;margin:0 auto;padding:1rem;border-top:1px solid var(--bord);color:var(--doux);font-size:.85rem}
+@media print{nav{display:none}}
